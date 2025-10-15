@@ -36,7 +36,7 @@
         "headline": "Science Gateways 2025: Example Portal",
 
         "logo": {
-          "src": "/images/Globus_logo_WHITE_square.png",
+          "src": "images/Globus_logo_WHITE_square.png",
           "alt": "Globus.org"
         },
         "navigation": {
@@ -100,7 +100,7 @@
             },
             {
               "label": "Preview",
-              "property": "[entries[0].content.previewImage, '/images/sg_placeholder.png'][0]",
+              "property": "[entries[0].content.previewImage, 'images/sg_placeholder.png'][0]",
               "type": "globus.embed",
               "options": {
                 "collection": "15b90ae8-7750-4f4e-969f-76272f96cae2",
